@@ -17,4 +17,4 @@
 
 В `v1.0.0` Windows installer подписан локальным тестовым Authenticode-сертификатом. Для проверки на другом компьютере импортируйте `wTune-Test-Signing.cer` в доверенные издатели. Для production нужен сертификат доверенного издателя.
 
-Android updater текущей native-сборки использует staging-канал `wtune.app/downloads/android/` и не переключается на GitHub автоматически. Для теста `1.0.0 → 1.0.1` нужен следующий APK с увеличенным `versionCode`, той же подписью и обновлённым staging-манифестом.
+Android updater `1.0.0+100` проверяет `version.json` и APK прямо в GitHub Releases. Для теста `1.0.0 → 1.0.1` нужен следующий APK с `versionCode=101`, той же подписью и новым GitHub-релизом.
